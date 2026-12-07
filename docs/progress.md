@@ -5,8 +5,14 @@
 Board 1 is a Waveshare ESP32-S3-Touch-LCD-1.54 exposed over native USB
 Serial/JTAG. Secure Boot and Flash Encryption are disabled. Its complete 16 MB
 factory flash was read twice and the copies matched. The backup is excluded
-from Git because it can contain device-specific data. Board 2 remains
-untouched.
+from Git because it can contain device-specific data.
+
+Board 2 (MAC 80:45:6b:35:af:e8) was read twice on 2026-12-07; the copies
+matched (SHA-256 7aac67a6...). Its flash was then erased and the firmware at
+0ff9b51 was written, so it has no tokens, Wi-Fi or pairing. Over USB it answers
+`>status` as `MuseGadget-35AFE8` and rejects a malformed token with
+`@sdk_token error invalid`. It is going to a recipient who follows
+`docs/recipient-setup.md`.
 
 The imported Muse Gadget SDK revision is
 `1db6a26f4ca56939c4465d8a12e241c1b1b5c8dc` under `firmware/`.

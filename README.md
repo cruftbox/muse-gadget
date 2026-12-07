@@ -42,7 +42,9 @@ changes, ESP-IDF, command-line tools, or firmware compilation.
   setup is performed from a phone on the same Wi-Fi network.
 - Board 1 runs on battery with USB disconnected after a battery replacement.
   Charging and battery runtime have not been verified.
-- A verified 16 MB factory backup exists outside Git. Board 2 remains untouched.
+- Verified 16 MB factory backups of both boards exist outside Git. Board 2 was
+  flashed with the current firmware on 2026-12-07 for a recipient, with no
+  tokens or pairing.
 - The Waveshare target builds with ESP-IDF 6.0.1.
 
 The verified backup is intentionally excluded from Git because it may contain
@@ -143,6 +145,10 @@ firmware updates preserve it. The verified sequence is therefore:
    `SDK token: (none)`.
 
 ## Configure a prepared gadget
+
+A recipient who must also load the SDK token themselves should follow
+[`docs/recipient-setup.md`](docs/recipient-setup.md), which covers every step
+from the token through the first spoken reply.
 
 These steps require no firmware changes, ESP-IDF installation, or command-line
 work.
